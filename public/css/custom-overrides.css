@@ -1,0 +1,111 @@
+/* Custom styles to override external stylesheets */
+/* This file is loaded last to ensure our styles take precedence */
+
+body {
+  margin: 0 !important;
+  padding-top: 80px !important;
+  box-sizing: border-box !important;
+}
+
+/* Responsive body padding for fixed header */
+/* Mobile devices (phones, 600px and down) */
+@media only screen and (max-width: 600px) {
+  body {
+    padding-top: 70px !important;
+  }
+}
+
+/* Small devices (portrait tablets and large phones, 600px and up) */
+@media only screen and (min-width: 600px) {
+  body {
+    padding-top: 75px !important;
+  }
+}
+
+/* Medium devices (landscape tablets, 768px and up) */
+@media only screen and (min-width: 768px) {
+  body {
+    padding-top: 80px !important;
+  }
+}
+
+/* Large devices (laptops/desktops, 992px and up) */
+@media only screen and (min-width: 992px) {
+  body {
+    padding-top: 85px !important;
+  }
+}
+
+/* Extra large devices (large laptops and desktops, 1200px and up) */
+@media only screen and (min-width: 1200px) {
+  body {
+    padding-top: 90px !important;
+  }
+}
+
+/* Ensure main content areas have proper spacing */
+.main-content {
+  padding-top: 20px !important;
+  min-height: calc(100vh - 80px) !important;
+}
+
+.page-container {
+  padding: 20px 0 !important;
+  min-height: calc(100vh - 80px) !important;
+}
+
+/* Override for full-screen pages like login */
+.no-header-padding {
+  padding-top: 0 !important;
+}
+
+/* Additional responsive logo styles */
+.logo-responsive {
+  height: auto !important;
+  width: auto !important;
+  max-height: 45px !important;
+  max-width: 200px !important;
+  object-fit: contain !important;
+  transition: all 0.3s ease !important;
+}
+
+.logo-responsive:hover {
+  transform: scale(1.05) !important;
+  filter: brightness(1.1) !important;
+}
+
+/* Responsive logo sizing */
+@media only screen and (max-width: 600px) {
+  .logo-responsive {
+    max-height: 35px !important;
+    max-width: 150px !important;
+  }
+}
+
+@media only screen and (min-width: 600px) {
+  .logo-responsive {
+    max-height: 40px !important;
+    max-width: 180px !important;
+  }
+}
+
+@media only screen and (min-width: 768px) {
+  .logo-responsive {
+    max-height: 45px !important;
+    max-width: 200px !important;
+  }
+}
+
+@media only screen and (min-width: 992px) {
+  .logo-responsive {
+    max-height: 50px !important;
+    max-width: 220px !important;
+  }
+}
+
+@media only screen and (min-width: 1200px) {
+  .logo-responsive {
+    max-height: 55px !important;
+    max-width: 250px !important;
+  }
+}
